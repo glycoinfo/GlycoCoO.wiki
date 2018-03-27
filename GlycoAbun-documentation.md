@@ -4,3 +4,10 @@ Example: [https://glyconavi.org/glycoabun/RC1.ttl](https://glyconavi.org/glycoab
 
 ## SPARQL endpoint
 Example: [https://sparql.glyconavi.org/sparql](https://sparql.glyconavi.org/sparql)<br/>
+
+### Sample of SPARQL Quety
+```
+SELECT *
+FROM <http://glyconavi.org/database/glycoabun>
+WHERE { ?s ?p ?o . } KIMIT 10
+```
