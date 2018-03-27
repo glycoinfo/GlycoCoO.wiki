@@ -9,5 +9,5 @@ Example: [https://sparql.glyconavi.org/sparql](https://sparql.glyconavi.org/spar
 ```
 SELECT *
 FROM <http://glyconavi.org/database/glycoabun>
-WHERE { ?s ?p ?o . } KIMIT 10
+WHERE { ?s ?p ?o . } lIMIT 10
 ```
