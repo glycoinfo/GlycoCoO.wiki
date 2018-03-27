@@ -14,6 +14,7 @@ Users should send an email to the following
 * Matthew Campbell (m.campbell2@griffith.edu.au)
 * Kiyoko F. Aoki-Kinoshita (kkiyoko@soka.ac.jp)
 * Rene Ranzinger (rene@ccrc.uga.edu)
+* Leyla Garcia (ljgarcia@ebi.ac.uk)
 
 with the following information:
 * what changes have been made to which branch
@@ -33,6 +34,7 @@ The following table contains the people involved in the development of the stand
 <tr><td>Matthew P. Campbell</td>		<td>Griffith University</td></tr>
 <tr><td>Kiyoko F. Aoki-Kinoshita</td>		<td>Soka University</td></tr>
 <tr><td>Rene Ranzinger</td>		<td>Complex Carbohydrate Research Center, University of Georgia</td></tr>
+<tr><td>Leyla Garcia</td>		<td>European Bioinformatics Institute</td></tr>
 </table>
 
 ## List of databases
