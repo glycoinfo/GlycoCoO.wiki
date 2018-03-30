@@ -1,6 +1,6 @@
 # Glycoconjugate Ontology
 
-Glycoconjugate Ontology (GlycoCoO) is a standard ontology for glycoconjugate data (glycocomjugate/glycolipid structures, publication information, biological source information, experimental data).
+Glycoconjugate Ontology (GlycoCoO) is a standard ontology for glycoconjugate data (glycoconjugate/glycolipid structures, publication information, biological source information, experimental data).
 
 ## Current version of GlycoRDF
 
