@@ -52,14 +52,14 @@ The following table show the databases and online resources providing their glyc
 - Sample information<br/>
 - Cross-references<br/>
 </td>
-<td><a href="https://glyconavi.org/">GlycoAbun documentation</a></td>
-<td><a href="http://glyconavi.org/glycoabun/{id}&amp;format=xml">Single structure</a></td>
+<td><a href="https://github.com/glycoinfo/GlycoCoO/wiki/GlycoAbun-documentation">GlycoAbun documentation</a></td>
+<td><a href="https://raw.githubusercontent.com/glyconavi/glycoabun/master/20180308-glycoworkshop-glycoprotein-sample.ttl">Single structure</a></td>
 </tr>
 
 <tr><td>UniCarbKB</td>
 <td></td>
-<td></td>
-<td></td>
+<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/UniCarbKB-Glycoprotein-SPARQL-Examples">UniCarbKB documentation</a></td>
+<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/Example-Reference-Compound-(UniCarbKB-2.0-Alpha)">Single structure</a></td>
 </tr>
 
 <tr><td>GlyConnect</td>
