@@ -10,6 +10,7 @@ Ontology: https://github.com/glycoinfo/GlycoCoO/blob/master/ontology/GlycoCoO.ow
 
 Users should send an email to the following 
 * Issaku Yamada (issaku@noguchi.or.jp)
+* Daisuke Shinmachi (xxxx@gmail.com)
 * Julien Mariethoz (julien.mariethoz@sib.swiss)
 * Matthew Campbell (m.campbell2@griffith.edu.au)
 * Kiyoko F. Aoki-Kinoshita (kkiyoko@soka.ac.jp)
