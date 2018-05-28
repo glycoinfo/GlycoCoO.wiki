@@ -32,7 +32,7 @@ The following table contains the people involved in the development of the stand
 <tr><td>Issaku Yamada</td>		<td>The Noguchi Institute</td></tr>
 <tr><td>Daisuke Shinmachi</td>		<td>SparqLite LLC</td></tr>
 <tr><td>Julien Mariethoz</td>		<td>Swiss Institute of Bioinformatics</td></tr>
-<tr><td>Matthew P. Campbell</td>		<td>Griffith University</td></tr>
+<tr><td>Matthew P. Campbell</td>		<td>Institute for Glycomics, Griffith University</td></tr>
 <tr><td>Kiyoko F. Aoki-Kinoshita</td>		<td>Soka University</td></tr>
 <tr><td>Rene Ranzinger</td>		<td>Complex Carbohydrate Research Center, University of Georgia</td></tr>
 <tr><td>Leyla Garcia</td>		<td>European Bioinformatics Institute</td></tr>
