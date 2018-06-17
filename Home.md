@@ -44,16 +44,14 @@ The following table show the databases and online resources providing their glyc
 <table>
   <tr><th>Database</th> <th>List of data types</th> <th>Documentation</th> <th>Example</th></tr>
 
-<tr><td>GlycoNAVI - GlycoAbun</td>
+<tr><td>GlycoNAVI</td>
 <td>
-- Glycoprotein, Glycolipid structures<br/>
-- Image<br/>
+- Glycoprotein structures<br/>
 - Glycosylation site<br/>
-- Glycan structure abundance<br/>
-- Sample information<br/>
+- Glycan structure abundance ratio<br/>
 - Cross-references<br/>
 </td>
-<td><a href="https://github.com/glycoinfo/GlycoCoO/wiki/GlycoAbun-documentation">GlycoAbun documentation</a></td>
+<td><a href="https://github.com/glycoinfo/GlycoCoO/wiki/GlycoAbun-documentation">GlycoNAVI documentation</a></td>
 <td><a href="https://raw.githubusercontent.com/glyconavi/glycoabun/master/20180308-glycoworkshop-glycoprotein-sample.ttl">Single structure</a></td>
 </tr>
 
