@@ -6,6 +6,6 @@ URL pattern: `UniCarbKB`<br/>
 
 ## Endpoint
 For remote querying use:
-http://http://43.240.96.87:40935
+http://http://http://203.101.226.16:40935. or http://rdf.unicarbkb.org
 
 For detailed description refer to the GitLab documentation, which includes example queries.
