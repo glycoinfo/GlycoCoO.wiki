@@ -56,9 +56,14 @@ The following table show the databases and online resources providing their glyc
 </tr>
 
 <tr><td>UniCarbKB</td>
-<td></td>
+<td>
+- Glycoprotein structures<br/>
+- Glycosylation sites (structure and/or composition)<br/>
+- Glycan structures<br/>
+- Experimental methods<br/>
+</td>
 <td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/UniCarbKB-Glycoprotein-SPARQL-Examples">UniCarbKB documentation</a></td>
-<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/Example-Reference-Compound-(UniCarbKB-2.0-Alpha)">Single structure</a></td>
+<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/Example-Reference-Compound-(UniCarbKB-2.0-Alpha)">Single structure</a><br/><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/UniCarbKB-Glycoprotein-SPARQL-Examples">Collection of Glycoprotein Examples</a><br/><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/location,-amino-acid-query-with-curation-notes">Glycosylation Site and Amino Acid Type</a></td>
 </tr>
 
 <tr><td>GlyConnect</td>
