@@ -69,7 +69,9 @@ The following table show the databases and online resources providing their glyc
 <tr><td>GlyConnect</td>
 <td></td>
 <td></td>
-<td></td>
+<td>
+<a href="https://raw.githubusercontent.com/glycoinfo/GlycoCoO/master/RDF_Sample/glyconnect.ttl">Single structure</a>
+</td>
 </tr>
 
 </table>
