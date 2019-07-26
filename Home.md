@@ -51,8 +51,11 @@ The following table show the databases and online resources providing their glyc
 - Glycan structure abundance ratio<br/>
 - Cross-references<br/>
 </td>
-<td><a href="https://github.com/glycoinfo/GlycoCoO/wiki/GlycoAbun-documentation">GlycoNAVI documentation</a></td>
-<td><a href="https://raw.githubusercontent.com/glyconavi/glycoabun/master/20180308-glycoworkshop-glycoprotein-sample.ttl">Single structure</a></td>
+<td><a href="https://github.com/glycoinfo/GlycoCoO/wiki/GlycoNAVI-documentation">GlycoNAVI documentation</a></td>
+<td>
+<a href="https://raw.githubusercontent.com/glycoinfo/GlycoCoO/master/RDF_Sample/GlycoNAVI/GlycoNAVI-Glycoconjugate.ttl">Glycoconjugate</a><br/>
+<a href="https://raw.githubusercontent.com/glycoinfo/GlycoCoO/master/RDF_Sample/GlycoNAVI/GlycoNAVI-Sample.ttl">GlycoSample</a>
+</td>
 </tr>
 
 <tr><td>UniCarbKB</td>
