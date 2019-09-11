@@ -65,8 +65,8 @@ The following table show the databases and online resources providing their glyc
 - Glycan structures<br/>
 - Experimental methods<br/>
 </td>
-<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/UniCarbKB-Glycoprotein-SPARQL-Examples">UniCarbKB documentation</a></td>
-<td><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/Example-Reference-Compound-(UniCarbKB-2.0-Alpha)">Single structure</a><br/><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/UniCarbKB-Glycoprotein-SPARQL-Examples">Collection of Glycoprotein Examples</a><br/><a href="https://gitlab.com/matthew.campbell1980/Unicarb-Glygen/wikis/location,-amino-acid-query-with-curation-notes">Glycosylation Site and Amino Acid Type</a></td>
+<td><a href="https://unicarbkb-glycostore.gitbook.io/data/">UniCarbKB GitBook</a></td>
+<td><a href="https://unicarbkb-glycostore.gitbook.io/data/#saccaride-id-publication-details">Single structure</a><br/><a href="https://unicarbkb-glycostore.gitbook.io/data/#glycosylation-site-and-glycosylation-site">Collection of Glycoprotein Examples</a><br/><a href="https://unicarbkb-glycostore.gitbook.io/data/#haptoglobin-uniprot-unicarbkb-id-glytoucan-position-amino-acid-and-curation-notes">Haptoglobin from Sample Examples</a></td>
 </tr>
 
 <tr><td>GlyConnect</td>
